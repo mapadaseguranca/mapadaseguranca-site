@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { InfoPill } from "./InfoPill";
 import { ShieldCheck } from "lucide-react";
-import { siInstagram, siFacebook, siYoutube } from "simple-icons";
+import { FiLinkedin, FiYoutube, FiInstagram, FiFacebook } from "react-icons/fi";
 
 const COLS = [
   {
@@ -88,19 +88,39 @@ export const Footer = () => {
           <div className="flex flex-wrap items-center gap-3">
             <InfoPill icon="sphere" text="Conforme MTE" color="safety" />
             <InfoPill icon="sphere" text="Certificado digital" color="safety" />
-            {/* <div className="ml-2 flex items-center gap-1">
-              {[siInstagram, siYoutube, siFacebook].map((icon, i) => (
-                <a
-                  key={i}
-                  href="#"
-                  className="grid h-8 w-8 place-items-center rounded-full border border-border text-muted-foreground transition-colors hover:border-primary/40 hover:text-primary"
-                  aria-label="Rede social"
-                >
-                  <Icon className="h-3.5 w-3.5" />
-                  
-                </a>
-              ))}
-            </div> */}
+            <div className="ml-2 flex items-center gap-1">
+              <Link
+                href="#"
+                className="p-2 rounded-full border border-border text-muted-foreground transition-colors hover:border-primary/40 hover:text-primary"
+                aria-label="Rede social"
+              >
+                <FiLinkedin size={14} />
+              </Link>
+
+              <Link
+                href="#"
+                className="p-2 rounded-full border border-border text-muted-foreground transition-colors hover:border-primary/40 hover:text-primary"
+                aria-label="Rede social"
+              >
+                <FiInstagram size={14} />
+              </Link>
+
+              <Link
+                href="#"
+                className="p-2 rounded-full border border-border text-muted-foreground transition-colors hover:border-primary/40 hover:text-primary"
+                aria-label="Rede social"
+              >
+                <FiFacebook size={14} />
+              </Link>
+
+              <Link
+                href="#"
+                className="p-2 rounded-full border border-border text-muted-foreground transition-colors hover:border-primary/40 hover:text-primary"
+                aria-label="Rede social"
+              >
+                <FiYoutube size={14} />
+              </Link>
+            </div>
           </div>
         </div>
       </div>
