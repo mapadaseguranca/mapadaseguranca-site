@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { Header } from "@/components/Header";
-import { Inter, Space_Grotesk } from "next/font/google"
+import { Inter, Space_Grotesk } from "next/font/google";
 import { Footer } from "@/components/Footer";
 
 export const metadata: Metadata = {
@@ -14,12 +14,12 @@ export const metadata: Metadata = {
 };
 
 const inter = Inter({
-  subsets: ['latin'],
-})
+  subsets: ["latin"],
+});
 
 const spacegrotesk = Space_Grotesk({
-  subsets: ['latin'],
-})
+  subsets: ["latin"],
+});
 
 export default function RootLayout({
   children,
@@ -30,9 +30,9 @@ export default function RootLayout({
     <html lang="en" className={`h-full antialiased`}>
       <body>
         <div className="flex min-h-screen w-full flex-col bg-background">
-          <Header/>
-          {children}
-          <Footer/>
+          <Header />
+          <main className="flex-1">{children}</main>
+          <Footer />
         </div>
       </body>
     </html>
