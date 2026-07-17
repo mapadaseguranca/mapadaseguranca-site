@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { InfoPill } from "./InfoPill";
 import { ShieldCheck } from "lucide-react";
 import { FiLinkedin, FiYoutube, FiInstagram, FiFacebook } from "react-icons/fi";
 
@@ -86,8 +85,15 @@ export const Footer = () => {
           </p>
 
           <div className="flex flex-wrap items-center gap-3">
-            <InfoPill icon="sphere" text="Conforme MTE" color="safety" />
-            <InfoPill icon="sphere" text="Certificado digital" color="safety" />
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-safety/40 bg-white px-3 py-1 text-[11px] font-medium text-safety-foreground">
+              <span className="h-1.5 w-1.5 rounded-full bg-safety" />
+              Conforme MTE
+            </span>
+
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-safety/40 bg-white px-3 py-1 text-[11px] font-medium text-safety-foreground">
+              <span className="h-1.5 w-1.5 rounded-full bg-safety" />
+              Certificado Digital
+            </span>
             <div className="ml-2 flex items-center gap-1">
               <Link
                 href="#"
