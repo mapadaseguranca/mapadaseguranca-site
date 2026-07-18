@@ -15,6 +15,8 @@ import {
   Users,
 } from "lucide-react";
 import heroImage from "@/../public/hero-safety.jpg";
+import { TrainingCard } from "@/components/TrainingCard";
+import { TRAININGS } from "@/data/nrs";
 
 const STATS = [
   { value: "+1.200", label: "empresas atendidas" },
@@ -77,6 +79,9 @@ const CompanyNames = [
 ];
 
 export default function Home() {
+  const featured = TRAININGS.filter((t) => t.featured).slice(0, 3);
+
+
   return (
     <>
       <section className="overflow-hidden">
@@ -214,15 +219,18 @@ export default function Home() {
             className="group inline-flex items-center gap-2 text-sm font-semibold text-primary"
           >
             Ver catálogo completo
-            <ArrowRight size={16} className="transition-transform group-hover:translate-x-0.5" />
+            <ArrowRight
+              size={16}
+              className="transition-transform group-hover:translate-x-0.5"
+            />
           </Link>
         </div>
 
-        {/* <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {featured.map((t) => (
             <TrainingCard key={t.slug} training={t} />
           ))}
-        </div> */}
+        </div>
       </section>
 
       <section className="bg-surface">
