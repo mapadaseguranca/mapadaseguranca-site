@@ -38,13 +38,13 @@ export const TrainingCard = ({ training }: { training: Training }) => {
 
       <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-muted-foreground">
         <span className="inline-flex items-center gap-1.5">
-          <Clock className="h-3.5 w-3.5" /> {training.hours}h
+          <Clock size={14} /> {training.hours}h
         </span>
         <span className="inline-flex items-center gap-1.5">
-          <MonitorPlay className="h-3.5 w-3.5" /> {training.modality}
+          <MonitorPlay size={14} /> {training.modality}
         </span>
         <span className="inline-flex items-center gap-1.5">
-          <GraduationCap className="h-3.5 w-3.5" /> {training.level}
+          <GraduationCap size={14} /> {training.level}
         </span>
       </div>
 
