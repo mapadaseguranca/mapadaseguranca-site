@@ -6,7 +6,7 @@ import { Footer } from "@/components/Footer";
 
 export const metadata: Metadata = {
   title: {
-    template: "%s  Mapa da Segurança",
+    template: "%s — Mapa da Segurança",
     default: "Mapa da Segurança — Treinamentos em Normas Regulamentadoras",
   },
   description:
