@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { Header } from "@/components/Header";
+import { Header } from "@/components/PageComponents/Header";
 import { Inter, Space_Grotesk } from "next/font/google";
-import { Footer } from "@/components/Footer";
+import { Footer } from "@/components/PageComponents/Footer";
 
 export const metadata: Metadata = {
   title: {
