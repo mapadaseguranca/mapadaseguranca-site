@@ -2,7 +2,6 @@ import { StaticImageData } from "next/image";
 import trainingClassroom from "../../public/training-classroom.jpg";
 
 export type Modality = "100% Online EaD";
-export type Level = "Básico" | "Intermediário" | "Avançado";
 export type Category =
   | "Altura"
   | "Espaço Confinado"
@@ -36,13 +35,13 @@ export interface Training {
   category: Category;
   hours: number;
   modality: Modality;
-  level: Level;
   validity: string;
-  audience: string;
+  audience?: string;
   price: string;
   featured?: boolean;
   trainingSchedule: string[];
   bannerImage: StaticImageData;
+  mainImage?: StaticImageData;
 }
 
 export function getTraining(slug: string) {
@@ -60,7 +59,6 @@ export const TRAININGS: Training[] = [
     category: "Espaço Confinado",
     hours: 16,
     modality: "100% Online EaD",
-    level: "Intermediário",
     validity: "1 ano",
     audience: "Trabalhadores autorizados e vigias.",
     price: "R$ 640",

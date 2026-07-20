@@ -43,9 +43,6 @@ export const TrainingCard = ({ training }: { training: Training }) => {
         <span className="inline-flex items-center gap-1.5">
           <MonitorPlay size={14} /> {training.modality}
         </span>
-        <span className="inline-flex items-center gap-1.5">
-          <GraduationCap size={14} /> {training.level}
-        </span>
       </div>
 
       <div className="mt-6 flex items-center justify-between border-t border-border pt-4">
