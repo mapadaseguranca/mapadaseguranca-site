@@ -1,9 +1,9 @@
 import { StaticImageData } from "next/image";
-import trainingClassroom from "../../public/training-classroom.jpg"
+import trainingClassroom from "../../public/training-classroom.jpg";
 
-type Modality = "100% Online EaD";
-type Level = "Básico" | "Intermediário" | "Avançado";
-type Category =
+export type Modality = "100% Online EaD";
+export type Level = "Básico" | "Intermediário" | "Avançado";
+export type Category =
   | "Altura"
   | "Espaço Confinado"
   | "Elétrica"
@@ -13,6 +13,18 @@ type Category =
   | "Ergonomia"
   | "Construção"
   | "Inflamáveis";
+
+export const CATEGORIES: Category[] = [
+  "Altura",
+  "Espaço Confinado",
+  "Elétrica",
+  "CIPA",
+  "EPI",
+  "Máquinas",
+  "Ergonomia",
+  "Construção",
+  "Inflamáveis",
+];
 
 export interface Training {
   slug: string;
@@ -31,11 +43,10 @@ export interface Training {
   featured?: boolean;
   trainingSchedule: string[];
   bannerImage: StaticImageData;
-  instructor: {
-    name: string;
-    role: string;
-    initials: string;
-  };
+}
+
+export function getTraining(slug: string) {
+  return TRAININGS.find((t) => t.slug === slug);
 }
 
 export const TRAININGS: Training[] = [
@@ -62,10 +73,5 @@ export const TRAININGS: Training[] = [
       "Noções de resgate e primeiros socorros",
     ],
     bannerImage: trainingClassroom,
-    instructor: {
-      name: "Camila Duarte",
-      role: "Técnica de Segurança sênior",
-      initials: "CD",
-    },
   },
 ];

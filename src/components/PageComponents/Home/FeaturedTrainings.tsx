@@ -1,4 +1,4 @@
-import { TrainingCard } from "@/components/TrainingCard";
+import { TrainingCard } from "@/components/PageComponents/TrainingCard";
 import { TRAININGS } from "@/data/nrs";
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
