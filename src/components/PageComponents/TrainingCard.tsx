@@ -56,7 +56,7 @@ export const TrainingCard = ({ training }: { training: Training }) => {
         </div>
         <span className="inline-flex items-center gap-1 text-sm font-medium text-primary transition-transform group-hover:translate-x-0.5">
           Ver detalhes
-          <ArrowUpRight className="h-4 w-4" />
+          <ArrowUpRight size={16} />
         </span>
       </div>
     </Link>

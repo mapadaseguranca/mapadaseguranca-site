@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import { Hero } from "@/components/PageComponents/Trainings/Hero";
+import { Hero } from "@/components/PageComponents/Trainings/HeroTrainings";
 import TrainingsClient from "@/components/PageComponents/Trainings/TrainingsClient";
 
 
