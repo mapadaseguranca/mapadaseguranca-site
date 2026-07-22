@@ -1,9 +1,10 @@
-import { Metadata } from "next"
+import type { Metadata } from 'next';
+import FaqClient from '../../components/PageComponents/Faq/FaqClient';
 
 export const metadata: Metadata = {
-    title: "Perguntas Frequentes"
-}
+  title: 'Perguntas Frequentes',
+};
 
 export default function FaqPage() {
-    return (<div></div>)
+  return <FaqClient />;
 }

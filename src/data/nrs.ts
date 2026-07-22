@@ -40,6 +40,7 @@ export interface Training {
   price: string;
   featured?: boolean;
   trainingSchedule: string[];
+  redirectLink?: string;
   bannerImage: StaticImageData;
   mainImage?: StaticImageData;
 }
