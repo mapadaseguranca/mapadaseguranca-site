@@ -1,7 +1,7 @@
 "use client"
 
 import { Search } from "lucide-react";
-import { useTrainingFilters } from "@/context/TrainingFiltersContext";
+import { useTrainingFilters } from "@/hooks/TrainingFiltersContext";
 
 export const SearchBar = () => {
   const { query, setQuery } = useTrainingFilters();

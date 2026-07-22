@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { useTrainingFilters } from "@/context/TrainingFiltersContext";
+import { useTrainingFilters } from "@/hooks/TrainingFiltersContext";
 import { TrainingCard } from "@/components/PageComponents/TrainingCard";
 import { PaginationMenu } from "./PaginationMenu";
 

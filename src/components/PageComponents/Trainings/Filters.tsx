@@ -2,7 +2,7 @@
 
 import { CATEGORIES } from "@/data/nrs";
 import { Filter } from "lucide-react";
-import { useTrainingFilters } from "@/context/TrainingFiltersContext";
+import { useTrainingFilters } from "@/hooks/TrainingFiltersContext";
 
 export const Filters = () => {
   const { cats, setCats, setMods, toggle, setQuery } = useTrainingFilters();
@@ -28,7 +28,7 @@ export const Filters = () => {
                 className={
                   "rounded-full border px-2.5 py-1 text-xs transition-colors " +
                   (active
-                    ? "border-primary bg-primary-soft text-primary-foreground"
+                    ? "border-primary bg-primary-soft text-white"
                     : "border-border bg-white text-muted-foreground hover:border-primary/40")
                 }
               >

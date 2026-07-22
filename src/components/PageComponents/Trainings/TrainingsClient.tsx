@@ -1,6 +1,6 @@
 "use client"
 
-import { TrainingFiltersProvider } from "@/context/TrainingFiltersContext";
+import { TrainingFiltersProvider } from "@/hooks/TrainingFiltersContext";
 import { SearchBar } from "./SearchBar";
 import { Filters } from "./Filters";
 import { TrainingList } from "./TrainingList";

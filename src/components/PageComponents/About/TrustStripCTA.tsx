@@ -48,7 +48,7 @@ export const AboutCTA = () => {
           </div>
           <Link
             href="/contato"
-            className="inline-flex items-center rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground"
+            className="inline-flex items-center rounded-full bg-primary px-6 py-3 text-sm font-semibold text-white"
           >
             Falar com consultor
           </Link>
