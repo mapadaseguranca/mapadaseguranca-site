@@ -16,7 +16,7 @@ export const Hero = () => {
         <div>
           <span className="inline-flex items-center gap-2 rounded-full border border-border bg-white px-3 py-1 text-xs font-medium text-muted-foreground">
             <span className="p-0.75 rounded-full bg-primary" />
-            Compliance NR ponta a ponta
+            Compliance NR de ponta a ponta
           </span>
           <h1 className="mt-5 font-display text-4xl font-semibold leading-[1.05] tracking-tight text-foreground md:text-6xl">
             Treinamentos de NR que a sua empresa precisa,
