@@ -4,7 +4,9 @@ import "@/app/globals.css";
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, ShieldCheck, ShoppingBag, X } from "lucide-react";
+import { Menu, ShoppingBag, X } from "lucide-react";
+import Logo from "@/../public/logo.png"
+import Image from "next/image";
 
 const NAV = [
   { href: "/", label: "Início" },
@@ -36,8 +38,8 @@ export const Header = () => {
     >
       <div className="container-page flex h-16 items-center justify-between gap-6">
         <Link href={"/"} className="flex items-center gap-2.5">
-          <span className="bg-primary text-white p-2 rounded-[14px] ">
-            <ShieldCheck strokeWidth={2.2} size={20}></ShieldCheck>
+          <span className="">
+            <Image src={Logo} alt="Logo Mapa da Segurança" height={36} width={36} />
           </span>
           <span className="flex flex-col leading-none">
             <span className="font-display text-base font-semibold tracking-tight text-foreground">
