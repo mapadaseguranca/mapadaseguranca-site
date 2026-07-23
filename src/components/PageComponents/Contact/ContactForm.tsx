@@ -168,6 +168,7 @@ export const ContactForm = () => {
         >
           <option value="Turma in company">Turma in company</option>
           <option value="Consultoria em NRs">Consultoria em NRs</option>
+          <option value="Solicitar Orçamento">Solicitar Orçamento</option>
           <option value="Dúvidas">Dúvidas</option>
           <option value="Outro">Outro</option>
         </select>
