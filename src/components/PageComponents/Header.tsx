@@ -39,14 +39,15 @@ export const Header = () => {
       <div className="container-page flex h-16 items-center justify-between gap-6">
         <Link href={"/"} className="flex items-center gap-2.5">
           <span className="">
-            <Image src={Logo} alt="Logo Mapa da Segurança" height={36} width={36} />
+            <Image src={Logo} alt="Logo Mapa da Segurança" height={48} />
           </span>
           <span className="flex flex-col leading-none">
             <span className="font-display text-base font-semibold tracking-tight text-foreground">
               Mapa da Segurança
             </span>
-            <span className="mt-0.5 text-[10px] font-medium uppercase tracking-[0.18em] text-muted-foreground">
-              Treinamentos em NR
+            <span className="mt-0.5 text-[10px] font-medium uppercase tracking-[0.18em] text-muted-foreground leading-3">
+              Treinamentos de <br /> Segurança do Trabalho <br /> e Ocupacionais
+              {/* Treinamentos em NR */}
             </span>
           </span>
         </Link>
