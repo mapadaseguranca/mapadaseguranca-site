@@ -72,11 +72,6 @@ export default async function TrainingDescriptionPage({
       item.category === training.category && item.slug !== training.slug,
   ).slice(0, 3);
 
-  const instructor = {
-    initials: "LS",
-    name: "Lucas Silva",
-    role: "Especialista em segurança ocupacional e NR-33",
-  };
 
   return (
     <>
@@ -110,10 +105,6 @@ export default async function TrainingDescriptionPage({
             </div>
           </div>
 
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-            {training.short}
-          </p>
-
           {training.mainImage && (
             <div className="mt-8 overflow-hidden rounded-2xl border border-border">
               <Image
@@ -133,12 +124,7 @@ export default async function TrainingDescriptionPage({
               <h2 className="font-display text-2xl font-semibold">
                 Sobre o curso
               </h2>
-              <p className="mt-3 text-muted-foreground">
-                O treinamento em {training.nr} — {training.title} capacita
-                profissionais a atender integralmente os requisitos da norma,
-                com foco em análise de risco, procedimentos operacionais seguros
-                e uso correto de equipamentos.
-              </p>
+              <p className="mt-3 text-muted-foreground">{training.short}</p>
             </div>
 
             <div>
@@ -169,7 +155,10 @@ export default async function TrainingDescriptionPage({
                   >
                     <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-semibold text-foreground">
                       {item.q}
-                      <ChevronRight size={16} className="text-muted-foreground transition-transform group-open:rotate-90" />
+                      <ChevronRight
+                        size={16}
+                        className="text-muted-foreground transition-transform group-open:rotate-90"
+                      />
                     </summary>
                     <p className="mt-3 text-sm text-muted-foreground">
                       {item.a}
@@ -212,8 +201,9 @@ export default async function TrainingDescriptionPage({
             </div>
 
             <Link
-              href="/carrinho"
+              href={training.redirectLink}
               className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-primary px-4 py-3 text-sm font-semibold text-white shadow-(--shadow-glow)"
+              target="_blank"
             >
               Matricular-se <ArrowRight size={16} />
             </Link>
