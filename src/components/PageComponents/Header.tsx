@@ -76,17 +76,6 @@ export const Header = () => {
 
         <div className="hidden items-center gap-2 md:flex">
           <Link
-            href="/carrinho"
-            aria-label="Carrinho"
-            className="relative grid h-10 w-10 place-items-center rounded-full border border-border bg-white text-foreground transition-colors hover:border-primary/40 hover:text-primary"
-          >
-            <ShoppingBag size={16} />
-            {/* <span className="absolute -right-1 -top-1 grid h-4 min-w-4 place-items-center rounded-full bg-primary px-1 text-[10px] font-semibold text-white">
-              
-            </span> */
-            /* ISSO VAI SER ALTERADO QUANDO A PESSOA COLOCAR NO CARRINHO */}
-          </Link>
-          <Link
             href="/contato"
             className="inline-flex items-center rounded-full bg-primary px-4 py-2.5 text-sm font-semibold text-white shadow-(--shadow-glow) transition-transform hover:-translate-y-px"
           >
