@@ -28,7 +28,7 @@ export const Filters = () => {
                 className={
                   "rounded-full border px-2.5 py-1 text-xs transition-colors " +
                   (active
-                    ? "border-primary bg-primary-soft text-white"
+                    ? "border-primary bg-primary-soft"
                     : "border-border bg-white text-muted-foreground hover:border-primary/40")
                 }
               >
