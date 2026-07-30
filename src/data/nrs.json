@@ -1,0 +1,24 @@
+[
+  {
+    "slug": "nr-33-espaco-confinado",
+    "nr": "NR-33",
+    "nrNumber": "33",
+    "title": "Espaço Confinado",
+    "short": "Segurança e saúde nos trabalhos em espaços confinados — trabalhador e vigia.",
+    "category": "Espaço Confinado",
+    "hours": 16,
+    "modality": "100% Online EaD",
+    "validity": "1 ano",
+    "audience": "Trabalhadores autorizados e vigias.",
+    "price": "R$ 640",
+    "featured": true,
+    "trainingSchedule": [
+      "Definições e responsabilidades",
+      "Reconhecimento, avaliação e controle de riscos",
+      "Funcionamento de equipamentos utilizados",
+      "Procedimentos e utilização da Permissão de Entrada e Trabalho",
+      "Noções de resgate e primeiros socorros"
+    ],
+    "bannerImage": "https://yqs3xta86rxeiqyd.private.blob.vercel-storage.com/TrainingBanners/25.png?vercel-blob-valid-until=1785440591045&vercel-blob-delegation=eyJzdG9yZUlkIjoic3RvcmVfWXFTM1h0QTg2UnhFSXFZRCIsIm93bmVySWQiOiJ0ZWFtX0hWQ2lYd1Vta3Y1MmU3WW44cU5SclJDdyIsInBhdGhuYW1lIjoiKiIsIm9wZXJhdGlvbnMiOlsiZ2V0IiwiaGVhZCJdLCJ2YWxpZFVudGlsIjoxNzg1NDgzMjM2MTEzLCJpYXQiOjE3ODU0NDAwMjY1NDh9.kY-T6Vfm1xG5IdB36TFBbVBwKnv96yxAwP_x6VZd8q0&vercel-blob-signature=dU-dG0Xz03WIfojKP6b1K2Bpy-gRo5wOvksyA1NH8HY"
+  }
+]

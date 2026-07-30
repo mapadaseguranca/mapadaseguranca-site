@@ -1,5 +1,4 @@
-import { StaticImageData } from "next/image";
-import trainingClassroom from "../../public/training-classroom.jpg";
+import trainingsData from "./nrs.json";
 
 export type Modality = "100% Online EaD";
 export type Category =
@@ -41,36 +40,28 @@ export interface Training {
   featured?: boolean;
   trainingSchedule: string[];
   redirectLink?: string;
-  bannerImage: StaticImageData;
-  mainImage?: StaticImageData;
+  bannerImage: string;
+  mainImage?: string;
+}
+
+interface TrainingSeed
+  extends Omit<Training, "bannerImage" | "mainImage"> {
+  bannerImage?: string;
+  mainImage?: string;
+}
+
+function mapTraining(training: TrainingSeed): Training {
+  return {
+    ...training,
+    bannerImage: training.bannerImage ?? "",
+    mainImage: training.mainImage ?? undefined,
+  };
 }
 
 export function getTraining(slug: string) {
   return TRAININGS.find((t) => t.slug === slug);
 }
 
-export const TRAININGS: Training[] = [
-  {
-    slug: "nr-33-espaco-confinado",
-    nr: "NR-33",
-    nrNumber: "33",
-    title: "Espaço Confinado",
-    short:
-      "Segurança e saúde nos trabalhos em espaços confinados — trabalhador e vigia.",
-    category: "Espaço Confinado",
-    hours: 16,
-    modality: "100% Online EaD",
-    validity: "1 ano",
-    audience: "Trabalhadores autorizados e vigias.",
-    price: "R$ 640",
-    featured: true,
-    trainingSchedule: [
-      "Definições e responsabilidades",
-      "Reconhecimento, avaliação e controle de riscos",
-      "Funcionamento de equipamentos utilizados",
-      "Procedimentos e utilização da Permissão de Entrada e Trabalho",
-      "Noções de resgate e primeiros socorros",
-    ],
-    bannerImage: trainingClassroom,
-  },
-];
+export const TRAININGS: Training[] = (trainingsData as TrainingSeed[]).map(
+  mapTraining,
+);

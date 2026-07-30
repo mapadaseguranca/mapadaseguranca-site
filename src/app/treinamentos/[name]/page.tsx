@@ -121,6 +121,7 @@ export default async function TrainingDescriptionPage({
                 alt={training.title}
                 width={1200}
                 height={900}
+                unoptimized
                 priority
                 className="h-72 w-full object-cover md:h-96"
               />
