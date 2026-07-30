@@ -93,13 +93,13 @@ export default async function TrainingDescriptionPage({
 
       <section className="container-page grid gap-10 py-14 lg:grid-cols-[1.4fr_1fr] lg:gap-14 lg:py-20">
         <div>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-col sm:flex-row items-center gap-4">
             <NRBadge number={training.nrNumber} size="lg" />
-            <div>
+            <div className="flex flex-col items-center sm:items-start">
               <span className="text-xs font-semibold uppercase tracking-widest text-primary">
                 {training.category}
               </span>
-              <h1 className="mt-1 font-display text-3xl font-semibold tracking-tight md:text-5xl">
+              <h1 className="mt-1 font-display text-2xl font-semibold tracking-tight md:text-4xl">
                 {training.title}
               </h1>
             </div>
@@ -119,7 +119,7 @@ export default async function TrainingDescriptionPage({
             </div>
           )}
 
-          <div className="mt-14 space-y-14">
+          <div className="mt-10 sm:mt-14 space-y-14">
             <div>
               <h2 className="font-display text-2xl font-semibold">
                 Sobre o curso
