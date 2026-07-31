@@ -5,6 +5,8 @@ import type { Training } from "@/data/nrs";
 import { NRBadge } from "./NRBadge";
 
 export const TrainingCard = ({ training }: { training: Training }) => {
+  const bannerImageSrc = training.bannerImage ?? "https://imgh.in/host/mkdm0u";
+
   return (
     <Link
       href={`/treinamentos/${training.slug}`}
@@ -12,7 +14,7 @@ export const TrainingCard = ({ training }: { training: Training }) => {
     >
       <div className="relative mb-4 aspect-video overflow-hidden rounded-sm">
         <Image
-          src={training.bannerImage}
+          src={bannerImageSrc}
           alt={training.title}
           fill
           unoptimized
