@@ -47,7 +47,6 @@ export const Header = () => {
             </span>
             <span className="mt-0.5 text-[10px] font-medium uppercase tracking-[0.18em] text-muted-foreground leading-3">
               Treinamentos <br /> Ocupacionais e de <br /> Segurança do Trabalho
-              {/* Treinamentos em NR */}
             </span>
           </span>
         </Link>
@@ -106,12 +105,6 @@ export const Header = () => {
               </Link>
             ))}
             <div className="mt-2 flex items-center gap-2">
-              <Link
-                href="/carrinho"
-                className="inline-flex flex-1 items-center justify-center gap-2 rounded-full border border-border px-4 py-2.5 text-sm font-medium"
-              >
-                <ShoppingBag size={16} /> Carrinho
-              </Link>
               <Link
                 href="/contato"
                 className="inline-flex flex-1 items-center justify-center rounded-full bg-primary px-4 py-2.5 text-sm font-semibold text-white"
