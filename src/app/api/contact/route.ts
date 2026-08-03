@@ -55,7 +55,7 @@ export async function POST(request: Request) {
   if (data.honeypot) {
     return new Response(
       JSON.stringify({ success: false, message: "Requisição suspeita." }),
-      { status: 400 },
+      { status: 401 },
     );
   }
 
