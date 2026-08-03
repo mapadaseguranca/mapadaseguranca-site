@@ -2,21 +2,11 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import {
-  ArrowRight,
-  Calendar,
-  ChevronRight,
-  Clock,
-  FileBadge,
-  GraduationCap,
-  MonitorPlay,
-  ShieldCheck,
-  Users,
-} from "lucide-react";
-import type { ComponentType } from "react";
+import { ChevronRight } from "lucide-react";
 import { NRBadge } from "@/components/PageComponents/NRBadge";
 import { TrainingCard } from "@/components/PageComponents/TrainingCard";
 import { getTraining, TRAININGS } from "@/data/nrs";
+import { BuyCard } from "@/components/PageComponents/TrainingsDetail/BuyCard";
 
 const FAQ = [
   {
@@ -72,7 +62,6 @@ export default async function TrainingDescriptionPage({
       item.category === training.category && item.slug !== training.slug,
   ).slice(0, 3);
 
-
   return (
     <>
       <section className="border-b border-border bg-surface">
@@ -127,13 +116,20 @@ export default async function TrainingDescriptionPage({
               <p className="mt-3 text-muted-foreground">{training.short}</p>
             </div>
 
+            <div className="lg:hidden">
+              <BuyCard training={training} />
+            </div>
+
             <div>
               <h2 className="font-display text-2xl font-semibold">
                 Conteúdo programático
               </h2>
               <ul className="mt-4 divide-y divide-border rounded-2xl border border-border bg-white">
                 {training.trainingSchedule.map((item, index) => (
-                  <li key={(item) + Math.floor(Math.random() * 9) + 1} className="flex items-center gap-4 p-5">
+                  <li
+                    key={`${index}-${item}`}
+                    className="flex items-center gap-4 p-5"
+                  >
                     <span className="mt-0.5 grid h-7 w-7 shrink-0 place-items-center rounded-full bg-primary-soft text-xs font-semibold text-primary">
                       {String(index + 1).padStart(2, "0")}
                     </span>
@@ -170,55 +166,8 @@ export default async function TrainingDescriptionPage({
           </div>
         </div>
 
-        <aside className="lg:sticky lg:top-24 lg:self-start">
-          <div className="rounded-2xl border border-border bg-white p-6 shadow-(--shadow-card)">
-            <div className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
-              Investimento para se profissionalizar
-            </div>
-            <div className="mt-1 font-display text-3xl font-semibold text-foreground">
-              {training.price}
-            </div>
-            <div className="mt-1 text-xs text-muted-foreground">
-              À vista ou em até 3x sem juros
-            </div>
-
-            <div className="mt-6 space-y-3 text-sm">
-              <Row
-                icon={Clock}
-                label="Carga horária"
-                value={`${training.hours} horas`}
-              />
-              <Row
-                icon={MonitorPlay}
-                label="Modalidade"
-                value={training.modality}
-              />
-              <Row
-                icon={FileBadge}
-                label="Validade"
-                value={training.validity}
-              />
-            </div>
-
-            <Link
-              href={training.redirectLink}
-              className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-primary px-4 py-3 text-sm font-semibold text-white shadow-(--shadow-glow)"
-              target="_blank"
-            >
-              Matricular-se <ArrowRight size={16} />
-            </Link>
-            <Link
-              href="/contato"
-              className="mt-2 inline-flex w-full items-center justify-center gap-2 rounded-full border border-border bg-white px-4 py-3 text-sm font-semibold text-foreground hover:border-primary/40"
-            >
-              Consultar valor in company
-            </Link>
-
-            <div className="mt-5 flex items-center gap-2 rounded-xl bg-surface px-3 py-2 text-[11px] text-muted-foreground">
-              <ShieldCheck size={16} className="text-safety" />
-              Certificado digital
-            </div>
-          </div>
+        <aside className="sticky top-24 self-start hidden lg:self-start lg:block">
+          <BuyCard training={training} />
         </aside>
       </section>
 
@@ -245,24 +194,5 @@ export default async function TrainingDescriptionPage({
         </section>
       )}
     </>
-  );
-}
-
-function Row({
-  icon: Icon,
-  label,
-  value,
-}: {
-  icon: ComponentType<{ className?: string }>;
-  label: string;
-  value: string;
-}) {
-  return (
-    <div className="flex items-center justify-between gap-4 border-t border-border pt-3 first:border-t-0 first:pt-0">
-      <span className="inline-flex items-center gap-2 text-muted-foreground">
-        <Icon className="h-4 w-4" /> {label}
-      </span>
-      <span className="text-right font-medium text-foreground">{value}</span>
-    </div>
   );
 }
