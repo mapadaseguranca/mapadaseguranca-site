@@ -133,7 +133,7 @@ export default async function TrainingDescriptionPage({
               </h2>
               <ul className="mt-4 divide-y divide-border rounded-2xl border border-border bg-white">
                 {training.trainingSchedule.map((item, index) => (
-                  <li key={item} className="flex items-center gap-4 p-5">
+                  <li key={(item) + Math.floor(Math.random() * 9) + 1} className="flex items-center gap-4 p-5">
                     <span className="mt-0.5 grid h-7 w-7 shrink-0 place-items-center rounded-full bg-primary-soft text-xs font-semibold text-primary">
                       {String(index + 1).padStart(2, "0")}
                     </span>
