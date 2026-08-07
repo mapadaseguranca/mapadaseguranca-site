@@ -32,17 +32,17 @@ export const Header = () => {
     <header
       className={
         !scrolled
-          ? "sticky top-0 z-40 w-full border-b border-transparent bg-background/80 backdrop-blur transition-all"
+          ? "sticky top-2 z-40 w-full border-b border-transparent bg-background/80 backdrop-blur transition-all"
           : "sticky top-0 z-40 w-full border-b border-transparent bg-background/80 backdrop-blur transition-all border-border shadow-[0_1px_0_rgba(0,0,0,0.02)]"
       }
     >
       <div className="container-page flex h-20 items-center justify-between gap-6 ">
         <Link href={"/"} className="flex items-center gap-2.5">
           <span className="">
-            <Image src={Logo} alt="Logo Mapa da Segurança" height={54} />
+            <Image src={Logo} alt="Logo Mapa da Segurança" height={70} />
           </span>
           <span className="flex flex-col leading-none">
-            <span className="font-display text-base font-semibold tracking-tight text-foreground">
+            <span className="font-display font-semibold tracking-tight text-foreground text-xl">
               Mapa da Segurança
             </span>
             <span className="mt-0.5 text-[10px] font-medium uppercase tracking-[0.18em] text-muted-foreground leading-3">
