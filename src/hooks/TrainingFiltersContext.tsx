@@ -2,7 +2,7 @@
 
 import React, { createContext, useContext, useEffect, useMemo, useState } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { TRAININGS, type Category } from "@/data/nrs";
+import { CATEGORIES, TRAININGS, type Category } from "@/data/nrs";
 
 type TrainingFiltersContextValue = {
   query: string;
@@ -11,11 +11,17 @@ type TrainingFiltersContextValue = {
   setCats: (c: Category[]) => void;
   mods: string[];
   setMods: (m: string[]) => void;
+  clearFilters: () => void;
   toggle: <T extends string>(list: T[], v: T, set: (v: T[]) => void) => void;
   filtered: typeof TRAININGS;
 };
 
 const TrainingFiltersContext = createContext<TrainingFiltersContextValue | undefined>(undefined);
+
+const buildUrl = (pathname: string, params: URLSearchParams) => {
+  const nextSearch = params.toString();
+  return nextSearch ? `${pathname}?${nextSearch}` : pathname;
+};
 
 export const TrainingFiltersProvider = ({ children }: { children: React.ReactNode }) => {
   const router = useRouter();
@@ -23,27 +29,77 @@ export const TrainingFiltersProvider = ({ children }: { children: React.ReactNod
   const searchParams = useSearchParams();
 
   const [query, setQueryState] = useState(searchParams.get("query") ?? "");
-  const [cats, setCats] = useState<Category[]>([]);
+  const [cats, setCatsState] = useState<Category[]>(() => {
+    const catsParam = searchParams.get("categories");
+    if (!catsParam) return [];
+
+    return catsParam
+      .split(",")
+      .map((value) => value.trim())
+      .filter((value): value is Category => CATEGORIES.includes(value as Category));
+  });
   const [mods, setMods] = useState<string[]>([]);
+
+  const updateSearchParams = (updater: (params: URLSearchParams) => void) => {
+    const params = new URLSearchParams(window.location.search);
+    updater(params);
+    router.replace(buildUrl(pathname, params), { scroll: false });
+  };
 
   const setQuery = (value: string) => {
     setQueryState(value);
 
-    const params = new URLSearchParams(searchParams.toString());
-    if (value) {
-      params.set("query", value);
-    } else {
-      params.delete("query");
-    }
+    updateSearchParams((params) => {
+      if (value) {
+        params.set("query", value);
+      } else {
+        params.delete("query");
+      }
+    });
+  };
 
-    const nextSearch = params.toString();
-    const nextUrl = nextSearch ? `${pathname}?${nextSearch}` : pathname;
-    router.replace(nextUrl, { scroll: false });
+  const setCats = (value: Category[]) => {
+    setCatsState(value);
+
+    updateSearchParams((params) => {
+      if (value.length > 0) {
+        params.set("categories", value.join(","));
+      } else {
+        params.delete("categories");
+      }
+    });
+  };
+
+  const clearFilters = () => {
+    setQueryState("");
+    setCatsState([]);
+    setMods([]);
+
+    updateSearchParams((params) => {
+      params.delete("query");
+      params.delete("categories");
+    });
   };
 
   useEffect(() => {
     const paramValue = searchParams.get("query") ?? "";
     setQueryState((currentValue) => (currentValue === paramValue ? currentValue : paramValue));
+
+    const catsParam = searchParams.get("categories");
+    const nextCats = catsParam
+      ? catsParam
+          .split(",")
+          .map((value) => value.trim())
+          .filter((value): value is Category => CATEGORIES.includes(value as Category))
+      : [];
+
+    setCatsState((currentValue) => {
+      const same =
+        currentValue.length === nextCats.length &&
+        currentValue.every((value, index) => value === nextCats[index]);
+
+      return same ? currentValue : nextCats;
+    });
   }, [searchParams]);
 
   const toggle = <T extends string>(list: T[], v: T, set: (v: T[]) => void) => {
@@ -66,7 +122,7 @@ export const TrainingFiltersProvider = ({ children }: { children: React.ReactNod
 
   return (
     <TrainingFiltersContext.Provider
-      value={{ query, setQuery, cats, setCats, mods, setMods, toggle, filtered }}
+      value={{ query, setQuery, cats, setCats, mods, setMods, clearFilters, toggle, filtered }}
     >
       {children}
     </TrainingFiltersContext.Provider>

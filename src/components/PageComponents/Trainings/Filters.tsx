@@ -5,7 +5,11 @@ import { Filter } from "lucide-react";
 import { useTrainingFilters } from "@/hooks/TrainingFiltersContext";
 
 export const Filters = () => {
-  const { cats, setCats, setMods, toggle, setQuery } = useTrainingFilters();
+  const { cats, setCats, toggle, clearFilters } = useTrainingFilters();
+
+  const handleClearFilters = () => {
+    clearFilters();
+  };
 
   return (
     <aside className="rounded-2xl border border-border bg-white p-5 lg:sticky lg:top-24 lg:self-start">
@@ -41,11 +45,7 @@ export const Filters = () => {
 
       <button
         type="button"
-        onClick={() => {
-          setCats([]);
-          setMods([]);
-          setQuery("");
-        }}
+        onClick={handleClearFilters}
         className="mt-6 w-full rounded-full border border-border bg-surface px-3 py-2 text-xs font-medium text-muted-foreground hover:text-foreground"
       >
         Limpar filtros
