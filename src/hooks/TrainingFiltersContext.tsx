@@ -23,6 +23,28 @@ const buildUrl = (pathname: string, params: URLSearchParams) => {
   return nextSearch ? `${pathname}?${nextSearch}` : pathname;
 };
 
+const slugifyCategory = (value: string) =>
+  value
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+
+const getCategoryFromSlug = (value: string): Category | undefined => {
+  const normalizedValue = slugifyCategory(value);
+
+  if (!normalizedValue) {
+    return undefined;
+  }
+
+  return (
+    CATEGORIES.find((category) => slugifyCategory(category) === normalizedValue) ??
+    (CATEGORIES.find((category) => category === (value as Category)) as Category | undefined)
+  );
+};
+
 export const TrainingFiltersProvider = ({ children }: { children: React.ReactNode }) => {
   const router = useRouter();
   const pathname = usePathname();
@@ -36,7 +58,8 @@ export const TrainingFiltersProvider = ({ children }: { children: React.ReactNod
     return catsParam
       .split(",")
       .map((value) => value.trim())
-      .filter((value): value is Category => CATEGORIES.includes(value as Category));
+      .map((value) => getCategoryFromSlug(value))
+      .filter((value): value is Category => Boolean(value));
   });
   const [mods, setMods] = useState<string[]>([]);
 
@@ -63,7 +86,7 @@ export const TrainingFiltersProvider = ({ children }: { children: React.ReactNod
 
     updateSearchParams((params) => {
       if (value.length > 0) {
-        params.set("categories", value.join(","));
+        params.set("categories", value.map((category) => slugifyCategory(category)).join(","));
       } else {
         params.delete("categories");
       }
@@ -90,7 +113,8 @@ export const TrainingFiltersProvider = ({ children }: { children: React.ReactNod
       ? catsParam
           .split(",")
           .map((value) => value.trim())
-          .filter((value): value is Category => CATEGORIES.includes(value as Category))
+          .map((value) => getCategoryFromSlug(value))
+          .filter((value): value is Category => Boolean(value))
       : [];
 
     setCatsState((currentValue) => {
