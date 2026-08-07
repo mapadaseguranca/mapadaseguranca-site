@@ -63,8 +63,8 @@ export const Header = () => {
                 key={item.href}
                 className={
                   !active
-                    ? "rounded-full px-3.5 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
-                    : "rounded-full px-3.5 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground bg-surface-muted"
+                    ? "rounded-full px-3.5 py-2 text-xl font-medium text-muted-foreground transition-colors hover:text-foreground"
+                    : "rounded-full px-3.5 py-2 text-xl font-medium text-muted-foreground transition-colors hover:text-foreground bg-surface-muted"
                 }
               >
                 {item.label}
@@ -76,7 +76,7 @@ export const Header = () => {
         <div className="hidden items-center gap-2 md:flex">
           <Link
             href="/contato"
-            className="inline-flex items-center rounded-full bg-primary px-4 py-2.5 text-sm font-semibold text-white shadow-(--shadow-glow) transition-transform hover:-translate-y-px"
+            className="inline-flex items-center rounded-full bg-primary px-6 py-3.5 text-xl font-semibold text-white shadow-(--shadow-glow) transition-transform hover:-translate-y-px"
           >
             Fale conosco
           </Link>
