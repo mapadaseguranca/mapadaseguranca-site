@@ -9,7 +9,7 @@ import Logo from "@/../public/logo.png"
 import Image from "next/image";
 
 const NAV = [
-  { href: "/", label: "Início" },
+  { href: "/", label: "Página inicial" },
   { href: "/treinamentos", label: "Treinamentos" },
   { href: "/sobre", label: "Sobre" },
   { href: "/faq", label: "FAQ" },
