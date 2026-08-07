@@ -4,7 +4,7 @@ import "@/app/globals.css";
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, ShoppingBag, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import Logo from "@/../public/logo.png"
 import Image from "next/image";
 
@@ -63,8 +63,8 @@ export const Header = () => {
                 key={item.href}
                 className={
                   !active
-                    ? "rounded-full px-3.5 py-2 text-xl font-medium text-muted-foreground transition-colors hover:text-foreground"
-                    : "rounded-full px-3.5 py-2 text-xl font-medium text-muted-foreground transition-colors hover:text-foreground bg-surface-muted"
+                    ? "rounded-full px-3.5 py-2 text-md font-medium text-muted-foreground transition-colors hover:text-foreground"
+                    : "rounded-full px-3.5 py-2 text-md font-medium text-muted-foreground transition-colors hover:text-foreground bg-surface-muted"
                 }
               >
                 {item.label}
