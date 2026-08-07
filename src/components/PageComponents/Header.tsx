@@ -39,10 +39,10 @@ export const Header = () => {
       <div className="container-page flex h-20 items-center justify-between gap-6 ">
         <Link href={"/"} className="flex items-center gap-2.5">
           <span className="">
-            <Image src={Logo} alt="Logo Mapa da Segurança" height={70} />
+            <Image src={Logo} alt="Logo Mapa da Segurança" height={64} />
           </span>
           <span className="flex flex-col leading-none">
-            <span className="font-display font-semibold tracking-tight text-foreground text-xl">
+            <span className="font-display font-semibold tracking-tight text-foreground text-lg">
               Mapa da Segurança
             </span>
             <span className="mt-0.5 text-[10px] font-medium uppercase tracking-[0.18em] text-muted-foreground leading-3">
@@ -76,7 +76,7 @@ export const Header = () => {
         <div className="hidden items-center gap-2 md:flex">
           <Link
             href="/contato"
-            className="inline-flex items-center rounded-full bg-primary px-6 py-3.5 text-xl font-semibold text-white shadow-(--shadow-glow) transition-transform hover:-translate-y-px"
+            className="inline-flex items-center rounded-full bg-primary px-4 py-3 text-md font-semibold text-white shadow-(--shadow-glow) transition-transform hover:-translate-y-px"
           >
             Fale conosco
           </Link>
