@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, Clock, GraduationCap, MonitorPlay } from "lucide-react";
+import { ArrowUpRight, Clock, MonitorPlay } from "lucide-react";
 import type { Training } from "@/data/nrs";
 import { NRBadge } from "./NRBadge";
 
