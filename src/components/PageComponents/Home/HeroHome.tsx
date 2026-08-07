@@ -26,9 +26,8 @@ export const Hero = () => {
             </span>
           </h1>
           <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
-            Capacitação técnica em Normas Regulamentadoras para operações
-            industriais, construção civil, energia e logística. Presencial, EAD
-            e in company — com certificação digital verificável.
+            Capacitação técnica em NR's para operações industriais, construção civil, energia e logística.<br /> 
+            Presencial, EaD e in company — com certificação digital.
           </p>
           <div className="mt-8 flex flex-wrap gap-3 flex-col items-start">
             <Link
@@ -54,7 +53,7 @@ export const Hero = () => {
           <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 text-xs text-muted-foreground">
             {[
               "Conforme MTE",
-              "Instrutores registrados",
+              "Instrutores habilitados",
               "Certificado com QR code",
               "Turmas in company",
             ].map((f) => (
@@ -77,7 +76,7 @@ export const Hero = () => {
             />
           </div>
 
-          <div className="absolute -left-10 bottom-8 hidden max-w-60 rounded-2xl border border-border bg-white p-4 shadow-(--shadow-card) md:block">
+          {/* <div className="absolute -left-10 bottom-8 hidden max-w-60 rounded-2xl border border-border bg-white p-4 shadow-(--shadow-card) md:block">
             <div className="flex items-center gap-2 text-xs font-semibold text-safety-foreground">
               <ShieldCheck size={16} className="text-safety" /> Certificado
               emitido
@@ -88,9 +87,9 @@ export const Hero = () => {
             <div className="mt-1 text-[11px] text-muted-foreground">
               Verificação por QR code · válido por 2 anos
             </div>
-          </div>
+          </div> */}
 
-          <div className="absolute -right-10 top-8 hidden rounded-2xl border border-border bg-white p-3 shadow-(--shadow-card) md:block">
+          {/* <div className="absolute -right-10 top-8 hidden rounded-2xl border border-border bg-white p-3 shadow-(--shadow-card) md:block">
             <div className="flex items-center gap-2">
               <div className="flex -space-x-2">
                 {["MT", "LG", "CD"].map((i) => (
@@ -109,7 +108,7 @@ export const Hero = () => {
                 <div className="text-muted-foreground">certificados</div>
               </div>
             </div>
-          </div>
+          </div> */}
         </div>
       </div>
     </section>

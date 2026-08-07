@@ -9,7 +9,7 @@ const VALUES = [
   {
     icon: Compass,
     title: "Visão",
-    text: "Ser a referência nacional em capacitação de NRs para operações industriais críticas.",
+    text: "Ser a referência nacional em capacitação de NRs para operações críticas.",
   },
   {
     icon: Heart,

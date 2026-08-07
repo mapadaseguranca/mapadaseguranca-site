@@ -16,7 +16,7 @@ const COLS = [
     title: "Institucional",
     links: [
       { href: "/sobre", label: "Sobre a Mapa da Segurança" },
-      { href: "/sobre", label: "Nossos instrutores" },
+      // { href: "/sobre", label: "Nossos instrutores" },
       { href: "/faq", label: "Perguntas frequentes" },
       { href: "/contato", label: "Contato" },
     ],
@@ -26,7 +26,7 @@ const COLS = [
     links: [
       { href: "/", label: "Política de privacidade" },
       { href: "/", label: "Termos de uso" },
-      { href: "/", label: "Cancelamento e reembolso" },
+      // { href: "/", label: "Cancelamento e reembolso" },
     ],
   },
 ] as const;
@@ -46,8 +46,8 @@ export const Footer = () => {
               </span>
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">
-              Treinamentos em Normas Regulamentadoras para empresas que levam
-              segurança e compliance a sério.
+              Treinamentos Ocupacionais para empresas que levam
+              Segurança do Trabalho e compliance a sério.
             </p>
 
             <div className="mt-6 space-y-2 text-sm text-muted-foreground">
@@ -58,7 +58,7 @@ export const Footer = () => {
           </div>
 
           {COLS.map((col) => (
-            <div key={col.title}>
+            <div key={col.title} className="mt-2.5">
               <h4 className="font-display text-sm font-semibold text-foreground">
                 {col.title}
               </h4>

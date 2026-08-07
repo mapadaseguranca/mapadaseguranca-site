@@ -1,24 +1,20 @@
 const TIMELINE = [
   {
-    year: "2007",
-    text: "Fundada por engenheiros de segurança em São Paulo com foco em NR-10.",
+    year: "2008",
+    text: "Fundada para realizar documentações e acomapanhar atividades nas empresas.",
   },
   {
-    year: "2013",
-    text: "Expansão para operações in company em construção, logística e energia.",
+    year: "2012",
+    text: "Expansão de nossas atividades para assessoria na montagem de grandes eventos.",
   },
   {
-    year: "2018",
-    text: "Lançamento da plataforma EAD própria e certificação com QR code.",
+    year: "2021",
+    text: "Criação da Holding segmentando as empresas por seu foco de atividade.",
   },
   {
-    year: "2022",
-    text: "Mais de 40 mil profissionais capacitados e presença nacional.",
-  },
-  {
-    year: "2025",
-    text: "Novo laboratório prático de altura e espaço confinado em Guarulhos.",
-  },
+    year: "2023",
+    text: "Início dos treinamentos no formato on-line.",
+  }
 ];
 
 export const Story = () => {
@@ -28,10 +24,10 @@ export const Story = () => {
           <div>
             <span className="eyebrow">Nossa história</span>
             <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight md:text-4xl">
-              Quase duas décadas dedicadas a NRs, in company e turmas abertas.
+              Quase duas décadas dedicadas à segurança e integridade dos seus funcionários, <span className="text-primary"> focando na melhor forma de investimento para sua empresa.</span>
             </h2>
           </div>
-          <ol className="relative border-l border-border pl-8">
+          <ol className="relative border-l border-border pl-8 mt-10">
             {TIMELINE.map((t) => (
               <li key={t.year} className="mb-8 last:mb-0">
                 <span className="absolute -left-2 grid h-4 w-4 place-items-center rounded-full border border-border bg-white">

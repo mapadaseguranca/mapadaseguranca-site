@@ -18,7 +18,7 @@ export default function SobrePage() {
 
       <Story/>
 
-      <Team/>
+      {/* <Team/> */}
 
       <AboutCTA />
     </>

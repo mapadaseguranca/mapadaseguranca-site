@@ -117,7 +117,7 @@ export const ContactForm = () => {
     >
       <h2 className="font-display text-2xl font-semibold">Envie sua mensagem</h2>
       <p className="mt-1 text-sm text-muted-foreground">
-        Conte um pouco sobre sua operação e as NRs de interesse.
+        Conte um pouco sobre sua empresa e os treinamentos de interesse.
       </p>
 
       <div className="mt-6 grid gap-4 md:grid-cols-2">
@@ -166,8 +166,8 @@ export const ContactForm = () => {
           onChange={handleChange}
           className="mt-2 w-full rounded-xl border border-border bg-white px-4 py-3 text-sm outline-none focus:border-primary/50"
         >
-          <option value="Turma in company">Turma in company</option>
-          <option value="Consultoria em NRs">Consultoria em NRs</option>
+          <option value="Turma in company">Treinamentos in company</option>
+          <option value="Consultoria em NRs">Consultoria</option>
           <option value="Solicitar Orçamento">Solicitar Orçamento</option>
           <option value="Dúvidas">Dúvidas</option>
           <option value="Outro">Outro</option>

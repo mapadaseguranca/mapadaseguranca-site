@@ -11,7 +11,7 @@ export const CTA = () => {
                 <Sparkles size={14} /> Turmas in company
               </span>
               <h2 className="mt-4 font-display text-3xl font-semibold tracking-tight md:text-4xl">
-                Monte um programa de NRs sob medida para a sua operação.
+                Monte um programa de NR's sob medida para a sua operação.
               </h2>
               <p className="mt-3 max-w-xl text-muted-foreground">
                 Consultoria + treinamentos + reciclagens em um único plano. Fale

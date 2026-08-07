@@ -13,17 +13,17 @@ export const ContactInfo = () => {
       </p>
       <div className="mt-10 space-y-4">
         {[
-          { icon: Phone, title: "Telefone", value: "+55 (11) 99841-0678" },
+          // { icon: Phone, title: "Telefone", value: "+55 (11) 99841-0678" },
           {
             icon: MessageCircle,
             title: "WhatsApp",
             value: "+55 (11) 99841-0678",
           },
-          {
-            icon: Mail,
-            title: "E-mail",
-            value: "mapadaseguranca@gmail.com",
-          },
+          // {
+          //   icon: Mail,
+          //   title: "E-mail",
+          //   value: "mapadaseguranca@gmail.com",
+          // },
           { icon: MapPin, title: "Sede", value: "São Paulo/SP" },
           {
             icon: Clock,

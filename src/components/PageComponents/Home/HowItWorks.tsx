@@ -9,7 +9,7 @@ const STEPS = [
   {
     icon: CalendarCheck,
     title: "Plano de treinamento",
-    text: "Montamos um cronograma personalizado — presencial, EAD ou híbrido.",
+    text: "Montamos um cronograma personalizado — presencial, EaD ou híbrido.",
   },
   {
     icon: Users,
@@ -28,7 +28,7 @@ export const HowItWorks = () => {
     <section className="bg-surface">
       <div className="container-page py-20 md:py-28">
         <div className="max-w-2xl">
-          <span className="eyebrow">Como funciona</span>
+          <span className="eyebrow">Atendimento à empresa</span>
           <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight md:text-4xl">
             Da avaliação inicial à emissão do certificado, em 4 etapas.
           </h2>

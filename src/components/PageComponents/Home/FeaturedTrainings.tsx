@@ -12,11 +12,11 @@ export const FeaturedTrainings = () => {
         <div className="max-w-2xl">
           <span className="eyebrow">Treinamentos em destaque</span>
           <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-foreground md:text-4xl">
-            Os cursos que a maior parte das empresas contrata primeiro.
+            Nossos cursos mais procurados
           </h2>
           <p className="mt-3 text-muted-foreground">
-            Todos aderentes às Normas Regulamentadoras vigentes e ministrados
-            por instrutores com registro no MTE.
+            Todos conforme as NR's - Normas Regulamentadoras e Leis vigentes e ministrados
+            por instrutores qualificados e habilitados.
           </p>
         </div>
         <Link

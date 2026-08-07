@@ -25,8 +25,7 @@ export const AboutCTA = () => {
         <div className="mt-12 flex flex-wrap items-center gap-3">
           {[
             { icon: ShieldCheck, label: "Conforme MTE" },
-            { icon: Award, label: "Certificados verificáveis" },
-            { icon: ShieldCheck, label: "ISO 9001" },
+            { icon: Award, label: "Certificados verificáveis" }
           ].map((c, i) => (
             <span
               key={i}
@@ -40,11 +39,11 @@ export const AboutCTA = () => {
         <div className="mt-14 flex flex-wrap items-center justify-between gap-4 rounded-3xl border border-border bg-white p-8">
           <div>
             <h3 className="font-display text-2xl font-semibold">
-              Vamos conversar sobre o programa da sua operação?
+              Informe sua necessidade. 
             </h3>
-            <p className="mt-1 text-sm text-muted-foreground">
-              Diagnóstico gratuito com um dos nossos engenheiros.
-            </p>
+            <h3 className="mt-1 text-2xl text-primary font-semibold">
+              Nós garantimos a solução.
+            </h3>
           </div>
           <Link
             href="/contato"
