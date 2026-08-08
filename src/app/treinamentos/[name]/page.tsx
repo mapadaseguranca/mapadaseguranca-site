@@ -15,7 +15,7 @@ const FAQ = [
   },
   {
     q: "A formação é presencial ou online?",
-    a: "A modalidade é 100% online EaD, com materiais e estrutura pensados para estudo remoto e acompanhamento prático.",
+    a: "A modalidade é 100% online, com materiais e estrutura pensados para estudo remoto e acompanhamento prático.",
   },
   {
     q: "O certificado tem validade?",
