@@ -5,7 +5,7 @@ import { Suspense } from "react";
 
 
 export const metadata: Metadata = {
-  title: "Treinamentos de NRs",
+  title: "Treinamentos em NRs - Normas Regulamentadoras",
 };
 
 export default function TreinamentosPage() {
