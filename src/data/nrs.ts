@@ -1,6 +1,6 @@
 import trainingsData from "./nrs.json";
 
-export type Modality = "100% Online EaD";
+export type Modality = "100% online";
 export type Category =
   | "Administração e negócios"
   | "Atendimento ao cliente"
