@@ -47,14 +47,9 @@ export const TrainingCard = ({ training }: { training: Training }) => {
             </span>
           </div>
 
-          <div className="flex items-center flex-col">
-            <div className="text-[10px] uppercase tracking-widest text-muted-foreground">
-              A partir de
-            </div>
-            <div className="font-display text-base font-semibold text-foreground">
+            <div className="font-display text-[21px] font-semibold text-foreground">
               {training.price}
             </div>
-          </div>
         </div>
       </Link>
 
