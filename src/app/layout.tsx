@@ -10,7 +10,9 @@ export const metadata: Metadata = {
     default: "Mapa da Segurança — Treinamentos em Normas Regulamentadoras",
   },
   description:
-    "Uma empresa de treinamentos em Normas Regulamentadoras Online com foco em profundidade técnica, didática moderna e certificação nacional.",
+    `Garanta hoje o treinamento que pode transformar a sua carreira e a sua empresa!
+    Com mais de 15 anos na área de SST, somos referência nacional em treinamentos de NR's - Normas Regulamentadoras com foco em profundidade técnica, didática moderna e certificação nacional.
+    Segurança do trabalho é cuidar de vidas, e nós levamos isso a sério. Não deixe para amanhã o que você pode mudar hoje. Invista em conhecimento, invista em segurança, invista em você e na sua equipe.`
 };
 
 const inter = Inter({
