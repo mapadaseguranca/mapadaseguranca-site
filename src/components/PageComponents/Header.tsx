@@ -5,7 +5,7 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
-import Logo from "@/../public/logo.png"
+import Logo from "@/../public/logo.png";
 import Image from "next/image";
 
 const NAV = [
@@ -33,10 +33,10 @@ export const Header = () => {
       className={
         !scrolled
           ? "sticky top-2 z-40 w-full border-b border-transparent bg-background/80 backdrop-blur transition-all"
-          : "sticky top-0 z-40 w-full border-b border-transparent bg-background/80 backdrop-blur transition-all border-border shadow-[0_1px_0_rgba(0,0,0,0.02)]"
+          : "sticky top-2 z-40 w-full border-b border-transparent bg-background/80 backdrop-blur transition-all border-border shadow-[0_1px_0_rgba(0,0,0,0.02)]"
       }
     >
-      <div className="container-page flex h-20 items-center justify-between gap-6 ">
+      <div className="container-page flex h-20 items-center justify-between gap-6 max-w-350!">
         <Link href={"/"} className="flex items-center gap-2.5">
           <span className="">
             <Image src={Logo} alt="Logo Mapa da Segurança" height={64} />
@@ -73,7 +73,14 @@ export const Header = () => {
           })}
         </nav>
 
-        <div className="hidden items-center gap-2 md:flex">
+        <div className="hidden items-center gap-5 md:flex">
+          <Link
+            href="https://finalizar.mapadaseguranca.com.br/painel/"
+            className="flex flex-col items-center justify-center text-md font-semibold text-primary shadow-(--shadow-glow) transition-transform hover:-translate-y-0.5 group"
+          >
+            Já sou aluno
+            <span className="w-full h-px bg-primary hidden group-hover:inline transition-transform duration-250"></span>
+          </Link>
           <Link
             href="/contato"
             className="inline-flex items-center rounded-full bg-primary px-4 py-3 text-md font-semibold text-white shadow-(--shadow-glow) transition-transform hover:-translate-y-px"
@@ -104,10 +111,17 @@ export const Header = () => {
                 {item.label}
               </Link>
             ))}
-            <div className="mt-2 flex items-center gap-2">
+            <div className="mt-2 flex items-center justify-between gap-5">
+              <Link
+                href="https://finalizar.mapadaseguranca.com.br/painel/"
+                className="flex flex-col flex-1 items-center justify-center text-md font-semibold text-primary shadow-(--shadow-glow) transition-transform hover:-translate-y-0.5 gap-0.5"
+              >
+                Já sou aluno
+                <span className="w-4/6 h-px bg-primary transition-transform duration-250"></span>
+              </Link>
               <Link
                 href="/contato"
-                className="inline-flex flex-1 items-center justify-center rounded-full bg-primary px-4 py-2.5 text-sm font-semibold text-white"
+                className="inline-flex flex-1 items-center justify-center rounded-full bg-primary px-4 py-2.5 text-md font-semibold text-white"
               >
                 Fale conosco
               </Link>
