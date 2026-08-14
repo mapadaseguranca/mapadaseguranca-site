@@ -1,5 +1,5 @@
 [
-    {
+  {
     "slug": "treinamento-de-nr-10",
     "nr": "NR-10",
     "nrNumber": "10",
@@ -9,7 +9,7 @@
     "hours": 40,
     "modality": "100% online",
     "validity": "1 ano",
-    "price": "R$199,99",
+    "price": "R$219,99",
     "featured": false,
     "redirectLink": "https://finalizar.mapadaseguranca.com.br/curso/treinamento-de-nr-10/",
     "trainingSchedule": [
