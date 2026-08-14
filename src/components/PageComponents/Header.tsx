@@ -76,10 +76,10 @@ export const Header = () => {
         <div className="hidden items-center gap-5 md:flex">
           <Link
             href="https://finalizar.mapadaseguranca.com.br/painel/"
-            className="flex flex-col items-center justify-center text-md font-semibold text-primary shadow-(--shadow-glow) transition-transform hover:-translate-y-0.5 group"
+            className="flex flex-col items-center justify-center text-md font-semibold text-primary shadow-(--shadow-glow) group"
           >
             Já sou aluno
-            <span className="w-full h-px bg-primary hidden group-hover:inline transition-transform duration-250"></span>
+            <span className="w-full h-px bg-primary opacity-0 group-hover:opacity-100 transition-all "></span>
           </Link>
           <Link
             href="/contato"
