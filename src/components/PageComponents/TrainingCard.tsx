@@ -75,7 +75,6 @@ export const TrainingCard = ({ training }: { training: Training }) => {
 
         <Link
           href={relatedHref}
-          onClick={(event) => event.stopPropagation()}
           className="z-10 inline-flex items-center gap-1 text-sm font-medium text-primary transition-transform group-hover:translate-x-0.75"
         >
           Relacionados
