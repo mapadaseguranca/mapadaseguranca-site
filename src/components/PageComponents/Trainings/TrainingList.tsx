@@ -5,6 +5,7 @@ import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useTrainingFilters } from "@/hooks/TrainingFiltersContext";
 import { TrainingCard } from "@/components/PageComponents/TrainingCard";
 import { PaginationMenu } from "./PaginationMenu";
+import { NRCard35 } from "../NRCard-35";
 
 const ITEMS_PER_PAGE = 12;
 
@@ -37,6 +38,7 @@ export const TrainingList = () => {
   return (
     <div className="flex flex-col gap-10">
       <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+        <NRCard35/>
         {paginated.map((t) => (
           <TrainingCard key={t.slug} training={t} />
         ))}
