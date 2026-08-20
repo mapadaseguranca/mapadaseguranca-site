@@ -80,11 +80,44 @@ export default function NRPage35() {
             </div>
           </div>
           <div className="flex flex-col gap-2 items-center mt-10 lg:mt-0">
-            <h1 className="bg-primary-soft p-5 rounded-2xl text-primary font-display font-[1000] lg:text-4xl text-3xl uppercase">Aviso!</h1>
-            <p className="text-lg mt-6">O treinamento NR-35 de trabalho em altura foi selecionado para ser <strong>apenas presencial</strong>, conforme a <a className="text-primary font-semibold" href="https://www.in.gov.br/web/dou/-/portaria-mte-n-1.259-de-15-de-julho-de-2026-719529365">PORTARIA MTE Nº 1.259, DE 15 DE JULHO DE 2026</a>.</p>
-            <h2 className="text-primary mt-7 font-display font-bold lg:text-3xl text-2xl self-start">Não fique para trás!</h2>
-            <p className="self-start text-lg">Garanta <span className="text-primary">hoje</span> seu treinamento de <a href="/contato" className="font-semibold">NR 35 - Trabalho em altura</a> conosco, para você e para toda sua equipe, <a href="/contato" className="text-primary font-semibold">Entre em Contato!</a></p>
-            <Link className="flex items-center justify-center gap-2 mt-5 bg-primary text-white px-5.5 py-4.5 rounded-full font-semibold text-lg" href={"/contato"}>Entrar em Contato <Send size={24}/></Link>
+            <h1 className="bg-primary-soft p-5 rounded-2xl text-primary font-display font-[1000] lg:text-4xl text-3xl uppercase">
+              Aviso!
+            </h1>
+            <p className="text-lg mt-6">
+              O treinamento de NR-35 passou a ser realizado obrigatoriamente no
+              formato 100% presencial, conforme exige a{" "}
+              <a
+                className="text-primary font-semibold"
+                href="https://www.in.gov.br/web/dou/-/portaria-mte-n-1.259-de-15-de-julho-de-2026-719529365"
+              >
+                PORTARIA MTE Nº 1.259, DE 15 DE JULHO DE 2026
+              </a>
+              , já constando na atualização da{" "}
+              <a href="/contato" className="font-semibold">
+                NR 35 - Trabalho em altura
+              </a>
+              .
+            </p>
+            <h2 className="text-primary mt-7 font-display font-bold lg:text-3xl text-2xl self-start">
+              Não fique para trás!
+            </h2>
+            <p className="self-start text-lg">
+              Garanta <span className="text-primary">hoje</span> seu treinamento
+              de{" "}
+              <a href="/contato" className="font-semibold">
+                NR 35 - Trabalho em altura
+              </a>{" "}
+              em formato 100% presencial conosco, para você e para toda sua equipe,{" "}
+              <a href="/contato" className="text-primary font-semibold">
+                Entre em Contato!
+              </a>
+            </p>
+            <Link
+              className="flex items-center justify-center gap-2 mt-5 bg-primary text-white px-5.5 py-4.5 rounded-full font-semibold text-lg"
+              href={"/contato"}
+            >
+              Entrar em Contato <Send size={24} />
+            </Link>
           </div>
         </div>
         <div className="pt-20">
