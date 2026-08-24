@@ -19,15 +19,15 @@ export const Hero = () => {
             Compliance NR de ponta a ponta
           </span>
           <h1 className="mt-5 font-display text-4xl font-semibold leading-[1.05] tracking-tight text-foreground md:text-6xl">
-            Treinamentos de NR que a sua empresa precisa,
+            Treinamentos de NR. <br />
+            A capacitação que você precisa.
             <span className="text-primary">
-              {" "}
-              com o profissionalismo que ela merece.
+              <br />
+              E a qualificação que faltava para sua equipe.
             </span>
           </h1>
           <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
-            Capacitação técnica em NR's para operações industriais, construção civil, energia e logística.<br /> 
-            Presencial, EaD e in company — com certificação digital.
+            Mais de 100 opções de treinamentos presenciais e online, EaD, in company e em CT. Todos com certificação digital.<br /> 
           </p>
           <div className="mt-8 flex flex-wrap gap-3 flex-col items-start">
             <Link
